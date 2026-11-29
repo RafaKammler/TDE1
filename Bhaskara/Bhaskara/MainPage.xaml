@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Bhaskara.MainPage" Title="Fórmula de Bhaskara">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="10" Spacing="25">
+            <Image Source="bhaskaraf.png" Aspect="AspectFit"/>
+
+            <Label Text="Digite os coeficientes da equação (ax² + bx + c = 0)" FontSize="15" HorizontalOptions="Center"/>
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label Text="a:" FontSize="Large" VerticalOptions="Center"/>
+                <Entry x:Name="EntryA" Placeholder="a" Keyboard="Numeric" WidthRequest="80"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label Text="b:" FontSize="Large" VerticalOptions="Center"/>
+                <Entry x:Name="EntryB" Placeholder="b" Keyboard="Numeric" WidthRequest="80"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10" HorizontalOptions="Center">
+                <Label Text="c:" FontSize="Large" VerticalOptions="Center"/>
+                <Entry x:Name="EntryC" Placeholder="c" Keyboard="Numeric" WidthRequest="80"/>
+            </HorizontalStackLayout>
+
+            <Button x:Name="btnCalcular" Text="Calcular Raízes" HorizontalOptions="Fill" Clicked="btnCalcular_Clicked"/>
+
+            <VerticalStackLayout Spacing="10" HorizontalOptions="Center" VerticalOptions="Center">
+                <Label Text="Resultado:" FontSize="15" HorizontalOptions="Center" />
+                <Label x:Name="lbResultado" Text="---" FontSize="20"
+                       FontAttributes="Bold" TextColor="Red" HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
